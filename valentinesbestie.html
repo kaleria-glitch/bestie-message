@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Valentine's Bestie</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#ffb6c1,#ffe4e1);
+    font-family: 'Comic Sans MS', cursive;
+    overflow:hidden;
+}
+
+/* flowers background */
+body::before{
+    content:"🌸 🌺 🌹 🌼 🌷 🌸 🌺 🌹 🌼 🌷";
+    position:absolute;
+    font-size:60px;
+    opacity:0.25;
+    width:100%;
+    height:100%;
+    text-align:center;
+    line-height:120px;
+}
+
+/* main text */
+.message{
+    text-align:center;
+    z-index:2;
+}
+
+h1{
+    font-size:60px;
+    color:#ff0066;
+    text-shadow:2px 2px white;
+}
+
+.hearts{
+    font-size:80px;
+    animation:beat 1s infinite;
+}
+
+/* teddy bears sides */
+.teddy-left, .teddy-right{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:120px;
+}
+
+.teddy-left{ left:20px; }
+.teddy-right{ right:20px; }
+
+/* animation */
+@keyframes beat{
+    0%{ transform:scale(1); }
+    50%{ transform:scale(1.2); }
+    100%{ transform:scale(1); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="teddy-left">🧸</div>
+<div class="teddy-right">🧸</div>
+
+<div class="message">
+    <h1>Happy Valentine's Day Bestie 💖</h1>
+    <div class="hearts">❤️ ❤️ ❤️</div>
+</div>
+
+</body>
+</html>
